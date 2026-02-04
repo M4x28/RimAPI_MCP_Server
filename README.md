@@ -7,6 +7,9 @@ Python MCP server that exposes RimWorld REST API (RIMAPI) endpoints as MCP tools
 - Python 3.10+
 - `mcp>=1.2.0`
 
+## Game prerequisites
+For this MCP server to work correctly, the RIMAPI mod must be installed and enabled in RimWorld, and a game save must be loaded (a running game session).
+
 ## Install (optional)
 If you only need to run the script, install `mcp`:
 ```powershell
